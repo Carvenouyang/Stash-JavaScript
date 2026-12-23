@@ -90,7 +90,7 @@ if (!targetUrl || !targetUrl.startsWith("http")) {
 
       $done({
         title: cardTitle,
-        content: `已用 ${bytesToSize(used)} / ${bytesToSize(total)}（${pct}）\n${makeBar(ratio)}         到期 ${expire}`,
+        content: `已用 ${bytesToSize(used)} / ${bytesToSize(total)}（${pct}）\n${makeBar(ratio)}          到期 ${expire}`,
         icon: defaultIcon,
         backgroundColor: defaultColor,
       });
